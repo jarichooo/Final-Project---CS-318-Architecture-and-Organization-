@@ -19,3 +19,22 @@ The Vehicle Registration System is an Assembly program designed to manage vehicl
 * Israel, Renna  M.
 * Montenegro, John Renzzo C.  
 * Orias, Mark Joseph C.
+
+## Methodology
+
+The [vehicle registration source](vehicle_registration_system/vehicle_registration_system.asm) uses NASM-style x86 Assembly and C runtime input/output functions. A menu dispatches to separate add, delete, search, and display routines. Records store a plate number, owner name, and active flag in a fixed-size in-memory array with a declared capacity of 100 vehicles. String comparison and copying routines support searches and record management.
+
+## Results and Limitations
+
+The source implements vehicle registration, lookup by plate or owner, deletion, and tabular display. It also includes checks for blank entries, duplicate plate numbers, invalid menu selections, and full storage. Records are held in memory during the session; file or database persistence is not implemented. No automated test report or measured performance benchmark is included.
+
+## Source, Data, and Documentation
+
+- [Vehicle registration system](vehicle_registration_system/) contains the Assembly source and compiled artifacts.
+- [Array and string learning task](Learning%20Task%20(Array%20and%20Strings)/) contains a supporting exercise.
+- The code documentation is linked at the top of this README.
+- No external dataset is required: users enter vehicle records at runtime. Use fictional owner names and plate numbers for demonstrations.
+
+## Topics
+
+`assembly` `x86` `nasm` `vehicle-registration` `modular-programming` `computer-architecture`
